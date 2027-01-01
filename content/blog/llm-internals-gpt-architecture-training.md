@@ -1,5 +1,6 @@
 ---
 title: "LLM Internals - GPT Architecture, Training, and Generation"
+youtubeId: "8VPb6C5_RwA"
 date: 2026-07-12T19:03:00+05:30
 summary: "Part 4 of my LLM Internals notes from Vizuara: GPT blocks, layer norm, GELU, feed-forward layers, residual connections, training loss, perplexity, and sampling."
 tags: ["llm", "gpt", "training"]

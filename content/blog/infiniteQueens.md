@@ -1,5 +1,6 @@
 ---
 title: "Infinite Queens"
+youtubeId: "hOW6A_QU1PE"
 date: 2022-11-30T00:24:13+05:30
 summary: "A journey from Donald Knuth's lecture to the infinite queens problem and its surprising mathematical structure."
 tags: ["math", "algorithms", "puzzles"]

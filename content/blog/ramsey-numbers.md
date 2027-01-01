@@ -1,5 +1,6 @@
 ---
 title: "Ramsey Numbers"
+youtubeId: "Q_jjaGsN0kg"
 date: 2026-07-11T00:24:46+05:30
 summary: "An exploration of Ramsey numbers, the probabilistic method, and how Erdos used it to prove surprising lower bounds."
 tags: ["math", "probability", "graphs", "proofs"]

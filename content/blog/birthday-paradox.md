@@ -1,5 +1,6 @@
 ---
 title: "Birthday Paradox"
+youtubeId: "d4_R3iKyFpg"
 date: 2024-07-28T00:24:13+05:30
 summary: "A quick probability walkthrough of why shared birthdays appear much sooner than intuition suggests."
 tags: ["probability", "math", "simulation"]

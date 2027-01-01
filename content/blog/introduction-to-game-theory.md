@@ -1,5 +1,6 @@
 ---
 title: "Introduction to Game Theory"
+youtubeId: "2ffrpdwn4sI"
 date: 2026-07-19T10:28:10+05:30
 summary: "A first introduction to players, strategies, payoffs, dominated choices, and why rational decisions can still produce bad outcomes."
 tags: ["game-theory", "math", "economics", "decision-making"]

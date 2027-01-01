@@ -1,5 +1,6 @@
 ---
 title: "LLM Internals - Tokenization, Embeddings, and Position"
+youtubeId: "k8WiW7tLXZ0"
 date: 2026-07-12T19:01:00+05:30
 summary: "Part 2 of my LLM Internals notes from Vizuara: tokenization, token IDs, byte pair encoding, input-target pairs, token embeddings, and positional embeddings."
 tags: ["llm", "tokenization", "embeddings"]
