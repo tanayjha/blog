@@ -1,5 +1,6 @@
 ---
 title: "Understanding Nash Equilibrium"
+youtubeId: "2ffrpdwn4sI"
 date: 2026-07-19T10:29:10+05:30
 summary: "A practical explanation of Nash equilibrium through best responses, coordination games, mixed strategies, penalty kicks, and Cournot competition."
 tags: ["game-theory", "nash-equilibrium", "math", "economics"]

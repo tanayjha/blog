@@ -1,5 +1,6 @@
 ---
 title: "LLM Internals - From Transformers to GPT"
+youtubeId: "k8WiW7tLXZ0"
 date: 2026-07-12T19:00:00+05:30
 summary: "Part 1 of my LLM Internals notes from Vizuara: transformers, encoder-decoder models, BERT, GPT, and why next-token prediction became so powerful."
 tags: ["llm", "transformers", "deep-learning"]

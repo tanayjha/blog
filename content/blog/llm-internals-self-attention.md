@@ -1,5 +1,6 @@
 ---
 title: "LLM Internals - Self-Attention and Multi-Head Attention"
+youtubeId: "8VPb6C5_RwA"
 date: 2026-07-12T19:02:00+05:30
 summary: "Part 3 of my LLM Internals notes from Vizuara: why attention was needed, how Q/K/V self-attention works, causal masking, dropout, and multi-head attention."
 tags: ["llm", "attention", "transformers"]

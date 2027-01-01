@@ -1,5 +1,6 @@
 ---
 title: "Evaluating million digits of Pi"
+youtubeId: "ZyPNXp1iV4c"
 date: 2022-08-16T00:24:13+05:30
 summary: "A hands-on exploration of computing a million digits of pi and the algorithms that make it possible."
 tags: ["math", "algorithms", "pi"]

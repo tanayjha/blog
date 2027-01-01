@@ -1,0 +1,28 @@
+{{- /* PaperMod also renders this partial on list and archive pages. */ -}}
+{{- if eq page . -}}
+  {{- with .Params.youtubeId -}}
+    <span class="post-video">
+      <a href="https://www.youtube.com/watch?v={{ . }}">Watch on YouTube</a>
+    </span>
+  {{- end -}}
+{{- end -}}
+
+{{- $details := slice -}}
+{{- if .Param "ShowReadingTime" -}}
+  {{- $details = $details | append (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime)) -}}
+{{- end -}}
+{{- if .Param "ShowWordCount" -}}
+  {{- $details = $details | append (i18n "words" .WordCount | default (printf "%d words" .WordCount)) -}}
+{{- end -}}
+{{- if not (.Param "hideAuthor") -}}
+  {{- with partial "author.html" . -}}
+    {{- $details = $details | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- if not .Date.IsZero -}}
+  <span title="{{ .Date }}">{{ .Date | time.Format (site.Params.DateFormat | default "January 2, 2006") }}</span>
+{{- end -}}
+{{- range $index, $detail := $details -}}
+  {{- if or $index (not $.Date.IsZero) }}&nbsp;·&nbsp;{{ end -}}
+  {{- $detail -}}
+{{- end -}}
